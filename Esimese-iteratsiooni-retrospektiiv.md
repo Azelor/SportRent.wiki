@@ -22,4 +22,4 @@ Alustame:
 
 ## STOP
 Lõpetada:
-projekti kontseptsiooni kallal töötamine (prototüüp ja tehnoloogiate valimine)
+* projekti kontseptsiooni kallal töötamine (prototüüp ja tehnoloogiate valimine)
