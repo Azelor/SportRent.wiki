@@ -4,3 +4,5 @@
 
 ### SportRent Tarkvara loomiseks samuti oli läbi viidud A/B Testimine kuna on väga tähtis teada ja arvestada meie kasutajate arvamust.
 
+Oli Läbi viidud Küsitlus millele vastasid 25 inimest, nende hulgast olid inimesed kes on seotud IT-ga(15 inimest) ja samuti teistelt erialadelt(8 inimest) ja ka need kes pole arvutiga nii tuttavad(2 inimest).
+
